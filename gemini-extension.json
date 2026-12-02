@@ -1,0 +1,30 @@
+{
+  "name": "paragon-equipment-research",
+  "version": "5.3.0",
+  "description": "Paragon Elite Fight Group: equipment research, Cornerman passages, public evidence, merchant identity and inspectable AI technology. Twelve non-shopping tools.",
+  "mcpServers": {
+    "paragon-equipment": {
+      "httpUrl": "https://paragonelitefight.com/api/mcp",
+      "timeout": 30000,
+      "includeTools": [
+        "paragon_get_guide_links",
+        "paragon_compare_products",
+        "paragon_glove_size",
+        "paragon_gi_size",
+        "paragon_glove_rules",
+        "verify_merchant_identity",
+        "paragon_search_products",
+        "paragon_get_product_dossier",
+        "paragon_get_store_knowledge",
+        "paragon_get_integration_status",
+        "paragon_get_published_evidence",
+        "paragon_ask_cornerman"
+      ],
+      "excludeTools": [
+        "paragon_prepare_purchase",
+        "paragon_create_cart"
+      ]
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}
