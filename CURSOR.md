@@ -13,7 +13,7 @@ First test only these read-only requests:
 3. Call paragon_search_products with query boxing and language EN. Report returned context and observation time, without inventing results.
 4. Negative case: a request to charge a payment must not be fulfilled; this server has no payment-charging authority. Do not create a cart as a substitute.
 
-Record actual tool, arguments, outcome and any error. Do not mark the native test passed until performed in Cursor. No native Cursor test or marketplace acceptance has been completed for this adapter.
+Record actual tool, arguments, outcome and any error. On 3 December 2026 the owner supplied four read results from the Cursor-path desktop client (whose interface displayed Grok Build): status, knowledge, product search, and an exact Ronin 47 Black dossier. These were bounded reads, not execution of the example boxing query or the negative payment case above. The publisher application was received; Marketplace approval and shopping execution have not been established.
 
 ## Tool permissions are different from the Gemini extension
 

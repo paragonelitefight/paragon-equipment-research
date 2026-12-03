@@ -1,31 +1,28 @@
-# Installation and gallery discovery
+# Connection routes and public distribution
+
+Use ANTIGRAVITY.md for the current Google individual-account route and CURSOR.md for the separate Cursor adapter. Google deprecated consumer-account access through Gemini CLI on 18 June 2026; do not follow the legacy sign-in route as a current free-account installation guide.
 
 ## Repository layout
 
-Upload these eight files directly to the root of paragonelitefight/paragon-equipment-research. Do not upload this package's parent directory, any ZIP, private Worker sources, old Registry folders or credentials. Keep gemini-extension.json at the repository root.
+Keep the existing public files. Add the complete antigravity/ subfolder and ANTIGRAVITY.md. Validate and install ONLY antigravity/, whose own plugin.json and mcp_config.json are isolated from legacy client files. Do not add a root .antigravity-plugin/plugin.json or root mcp_config.json from the superseded 5.3.1 candidate. Preserve .cursor-plugin/plugin.json and mcp.json for Cursor. Retain gemini-extension.json and GEMINI.md as legacy compatibility artifacts; their 12-tool allowlist does not apply to Antigravity or Cursor.
+
+Upload only reviewed repository content, not outer status files, ZIPs, executables, personal settings, private sources, credentials or unapproved license files.
+
+## Acceptance as of 3 December 2026
+
+- Official MCP Registry 5.3.0: independently read on 2 December.
+- Claude Free custom connection: 14 tools discovered; owner supplied two successful read results.
+- Cursor-path desktop client: 14 tools discovered; owner supplied status, knowledge, search and dossier read results. Publisher application received; Marketplace approval not established.
+- Antigravity CLI 1.5.23: Starter account access, 14 tools discovered, two owner-supplied read results after individual approvals. This exercised the manual workspace configuration, not installation of the new plugin.
+- Packaged Antigravity plugin 5.3.2: strict native validation passed on 3 December 2026 in Antigravity CLI 1.5.23, with one MCP server and findings: []. This is based on the owner's supplied native output. Plugin installation has not been performed and is unnecessary for the already-working manual connection.
+- All-tool acceptance, shopping execution, worldwide buyer contexts, consumer Gemini availability and independent certification are NOT established.
 
 ## Discovery
 
-Add the repository topic gemini-cli-extension. The official Gemini CLI extension gallery documents daily crawling of public tagged repositories and validation. This is not immediate approval, a Google endorsement or inclusion in the consumer Gemini chat product.
+The existing gemini-cli-extension repository topic targets the legacy Gemini gallery, not Antigravity Marketplace. An earlier public catalog check did not find this repository; the topic alone is not acceptance.
 
-Official release guide: https://geminicli.com/docs/extensions/releasing/
+Antigravity supports direct GitHub plugin installation separately from Marketplace review. Follow ANTIGRAVITY.md to avoid duplicate manual/plugin connections. Do not claim native plugin validation until it is run.
 
-## Optional actual client installation
+## Rights
 
-Only after confirming the installed Gemini CLI/account's current cost and permissions:
-
-    gemini extensions install https://github.com/paragonelitefight/paragon-equipment-research
-
-Review the client prompt and do not approve unexpected scripts, credentials, automatic trust or charges. Check that the extension exposes the twelve tools in TOOLS.md and excludes both shopping tools. Then perform the minimal two-call read-only check described there. Stop if the client requests a paid plan, API billing or purchased credits.
-
-## Acceptance record
-
-- MCP server metadata 5.3.0: separately checked before this package.
-- Official MCP Registry 5.3.0: public record independently read on 2 December 2026.
-- Claude Free custom connection: Connected and 14 discovered server tools visible in owner screenshot; the owner supplied a reply reporting the two read-only calls succeeded. This is a different client/configuration from Gemini.
-- This exact extension in native Gemini CLI: not run or accepted yet.
-- Public GitHub upload, topic indexing and gallery listing: must be checked after the owner publishes these files; not established by creating an empty repository.
-
-## Rights boundary
-
-No new software license is granted by this package. No license file from a larger source bundle is included. Public visibility is not a transfer of rights to product images, technical PDFs, third-party quotations, trademarks or private server code. Do not select an automatic license template without a separate rights decision.
+No new reuse license is granted. Public visibility does not transfer rights to images, technical PDFs, quotations, trademarks or private code. Do not choose an automatic license template or republish third-party binaries without a separate rights review.

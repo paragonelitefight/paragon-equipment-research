@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "paragon-equipment": {
+      "serverUrl": "https://paragonelitefight.com/api/mcp"
+    }
+  }
+}
