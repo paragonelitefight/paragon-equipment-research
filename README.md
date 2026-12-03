@@ -5,7 +5,7 @@
 
 Paragon is a Greece-based boxing and Brazilian jiu-jitsu equipment business serving international customers. Its connected engineering programme makes equipment information, dated research passages, publisher identity and public evidence inspectable by people and compatible AI clients. Delivery eligibility and final charges still depend on the actual destination and checkout.
 
-This repository is the public Gemini CLI connection package, not the private Worker codebase. It opens twelve non-shopping tools on Paragon's existing HTTPS MCP server. It contains no executable installation hooks, binaries, credentials or automatic approval settings.
+This repository contains the public Gemini CLI connection package and an additive Cursor adapter candidate, not the private Worker codebase. The Gemini extension opens twelve non-shopping tools on Paragon's existing HTTPS MCP server. See [CURSOR.md](CURSOR.md) for the separate Cursor adapter, local test cases and its different permissions: Cursor connects the full fourteen-tool server, including shopping tools, and does not inherit the Gemini tool allowlist. Neither package contains executable installation hooks, binaries, credentials or automatic approval settings. The Cursor adapter has not yet been tested in the native client or accepted into the marketplace.
 
 ### Explore the whole programme
 - **Equipment and buying knowledge:** product discovery, product dossiers, chart-bound sizing and source-linked competition guidance.
